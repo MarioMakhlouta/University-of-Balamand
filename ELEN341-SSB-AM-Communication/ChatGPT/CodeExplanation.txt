@@ -1,0 +1,243 @@
+Awesome—let’s walk through your script **line by line** in plain, simple language. I’ll explain **what each variable means**, **what each line does**, and **what each plot shows**.
+
+---
+
+# 1) Parameters & Baseband message
+
+```matlab
+Fs = 100e3;               % Sampling rate = 100 kHz
+```
+
+* **`Fs`**: how many samples per second we take. Here: **100,000 samples/sec**.
+* Higher `Fs` = better time resolution and more accurate frequency handling.
+
+```matlab
+T  = 1.0;                 % Signal duration = 1 second
+t  = 0:1/Fs:(T - 1/Fs);   % Time vector (0 to 1 s, step 1/Fs)
+```
+
+* **`T`**: total length of our signal: **1 second**.
+* **`t`**: time stamps of each sample, starting at 0, stepping by `1/Fs`, up to just before 1 s.
+* Because `T = 1`, the FFT frequency bin spacing becomes **1 Hz** (very convenient later).
+
+```matlab
+f1 = 5;                   % Intermediate frequency (Hz)
+fc = 10000;               % Carrier frequency (Hz)
+f2 = fc + f1;             % Second LO frequency = fc + f1 (10005 Hz)
+```
+
+* **`f1`**: the **low audio local oscillator** (Weaver method’s first LO), **5 Hz**.
+* **`fc`**: the **RF carrier**, **10,000 Hz** (10 kHz).
+* **`f2`**: second LO used for up/down-conversion, set to **`fc + f1 = 10005 Hz`**.
+
+```matlab
+message = cos(2*pi*10 * t);   % 10 Hz cosine
+```
+
+* **`message`**: your **baseband** (original) signal ( f(t) = \cos(2\pi\cdot10t) ), a **10 Hz** tone.
+* This is what you want to send and later recover.
+
+---
+
+# 2) Weaver Modulation – Stage 1 (shift message to a low IF)
+
+```matlab
+LO1_cos = cos(2*pi*f1 * t);   % cos(2πf1t) for I branch
+LO1_sin = sin(2*pi*f1 * t);   % sin(2πf1t) for Q branch
+```
+
+* Two **low-frequency oscillators** at 5 Hz:
+
+  * **`LO1_cos`** goes to the **I (in-phase)** branch.
+  * **`LO1_sin`** goes to the **Q (quadrature)** branch.
+
+```matlab
+I1 = message .* LO1_cos;      % I branch mixer output
+Q1 = message .* LO1_sin;      % Q branch mixer output
+```
+
+* **Multiply = mix** in frequency.
+* Mixing the 10 Hz message with 5 Hz creates **sum** and **difference** components (around **15 Hz** and **5 Hz**) in both I and Q.
+
+---
+
+# 3) Ideal Low-pass filters on I and Q (keep only 0…5 Hz)
+
+```matlab
+N = length(t);
+cutoff = 5;  % cutoff frequency in Hz (B/2)
+```
+
+* **`N`**: number of samples (here 100,000).
+* **`cutoff`**: low-pass cutoff **5 Hz** (because message bandwidth B=10 Hz ⇒ B/2 = 5 Hz).
+
+```matlab
+I1_fft = fft(I1); % fft stands for fast fourier transform
+I1_fft(cutoff+2 : end-cutoff) = 0;   % zero out frequency components outside ±5 Hz
+I1_filt = real(ifft(I1_fft));       % filtered I branch (0.5*cos(2π*5t))
+```
+
+* **`fft`** converts the signal to frequency domain.
+* **Zeroing bins** outside ±5 Hz keeps only the part near DC (0 to 5 Hz).
+* **`ifft`** takes it back to time domain → **`I1_filt`** is basically **0.5·cos(2π·5t)** (the 15 Hz term got removed).
+
+```matlab
+Q1_fft = fft(Q1);
+Q1_fft(cutoff+2 : end-cutoff) = 0;
+Q1_filt = real(ifft(Q1_fft));       % filtered Q branch (-0.5*sin(2π*5t))
+```
+
+* Same idea for Q: keep only 0…5 Hz content.
+* **`Q1_filt`** becomes roughly **−0.5·sin(2π·5t)**.
+
+> **Why this works “by magic”:** Because `T = 1 s`, each FFT bin = **1 Hz**. So “keep ±5 Hz” is as simple as “keep the first 6 bins around DC and mirror on the other side.” If you change `T`, you must convert Hz → bin index properly.
+
+---
+
+# 4) Weaver Modulation – Stage 2 (upconvert to RF and make SSB)
+
+```matlab
+LO2_cos = cos(2*pi*f2 * t); 
+LO2_sin = sin(2*pi*f2 * t);
+```
+
+* **Second LO pair** at **10005 Hz** (cos and sin).
+* Used to shift the filtered I/Q (at ~5 Hz) up to **RF around 10 kHz**.
+
+```matlab
+I2 = I1_filt .* LO2_cos;    % I branch upconversion
+Q2 = Q1_filt .* LO2_sin;    % Q branch upconversion
+```
+
+* Multiply again = **upconvert** each branch by 10005 Hz.
+* Now each branch has components near **`f2 ± 5` Hz** (i.e., ~10000 and ~10010 Hz).
+
+```matlab
+phi = I2 + Q2;   % resulting SSB-modulated signal at ~10010 Hz (USB)
+```
+
+* **Key step:** summing I and Q with **cos/sin** LOs causes **one sideband to cancel** and the **other to add**.
+* Result: **Single-Sideband (SSB), Upper Sideband (USB)** at about **`fc + 10 = 10010 Hz`** only (no strong 9990 Hz).
+
+---
+
+# 5) Plot the SSB signal in time (zoomed)
+
+```matlab
+figure;
+t_zoom = t(1:100);              % first 0.001 s (1 ms) for zoomed view
+plot(t_zoom, phi(1:100));
+xlabel('Time (s)'); ylabel('\phi(t) amplitude');
+title('SSB-SC Modulated Signal \phi(t) - Time Domain (Zoomed 1 ms)');
+grid on;
+```
+
+* **What you see:** a **high-frequency ripple** (around 10 kHz) because we are looking at a very short time (1 ms).
+* This confirms we upconverted near the carrier band.
+
+---
+
+# 6) Plot the magnitude spectrum |Φ(f)|
+
+```matlab
+Phi = fft(phi);
+N2 = floor(N/2);               % one-sided spectrum length (N even)
+freq = (0:N2) * (Fs/N);        % frequency axis from 0 to Fs/2
+Phi_mag = abs(Phi(1:N2+1));    % one-sided magnitude spectrum
+figure;
+plot(freq, Phi_mag);
+xlim([0 12000]);  % focus x-axis to 0–12 kHz range for clarity
+xlabel('Frequency (Hz)'); ylabel('|Phi(f)|');
+title('Spectrum of SSB Signal \phi(t)');
+grid on;
+```
+
+* **`Phi`**: frequency-domain version of `phi`.
+* **`freq`**: frequency axis from 0 to Fs/2 (one-sided).
+* **What you see:** a **single strong line near ~10010 Hz** and **no strong line near 9990 Hz** → **USB confirmed**.
+
+---
+
+# 7) Weaver Demodulation – Stage 1 (mix down with f2 and LPF)
+
+```matlab
+I3 = phi .* LO2_cos;   % mix with cos(2πf2t)
+Q3 = phi .* LO2_sin;   % mix with sin(2πf2t)
+```
+
+* Multiply the RF SSB by the **same f2 LOs** to **bring it back down** to low frequencies (~5 Hz region again, plus a very high term near 2·f2 that we’ll remove).
+
+```matlab
+I3_fft = fft(I3);
+I3_fft(cutoff+2 : end-cutoff) = 0;
+I3_filt = real(ifft(I3_fft));   % recovered I at 5 Hz
+
+Q3_fft = fft(Q3);
+Q3_fft(cutoff+2 : end-cutoff) = 0;
+Q3_filt = real(ifft(Q3_fft));   % recovered Q at 5 Hz
+```
+
+* Low-pass both branches again to **keep only the ~0…5 Hz** terms and throw away the high-frequency (around **2·f2 ≈ 20 kHz**) junk.
+* Now **`I3_filt`** and **`Q3_filt`** are your clean **low-IF** versions again.
+
+---
+
+# 8) Weaver Demodulation – Stage 2 (back to baseband and scale)
+
+```matlab
+recovered_base = I3_filt .* LO1_cos + Q3_filt .* LO1_sin;
+```
+
+* Mix with **f1** (5 Hz) again and **sum** I and Q (mirror of the modulator logic).
+* This cancels the low-IF and moves energy to **baseband 10 Hz**.
+
+```matlab
+recovered = 4 * recovered_base;   % scale by 4 to restore original amplitude
+```
+
+* Each mixing stage effectively halves amplitude (cos×cos averages to 1/2 on the base component).
+* Two stages ⇒ roughly **¼** overall, so multiply by **4** to bring amplitude back ≈ **1**.
+
+---
+
+# 9) Compare original vs recovered
+
+```matlab
+figure;
+plot(t, message, 'b-', t, recovered, 'r--');
+xlabel('Time (s)'); ylabel('Signal amplitude');
+title('Recovered Signal vs. Original Message');
+legend('Original f(t) = cos(2π·10t)', 'Recovered signal');
+xlim([0 0.5]); grid on;
+```
+
+* **What you see:** red dashed (recovered) sits **on top of** the blue (original) for the first **0.5 s**.
+* This shows your **demodulator works** and you **recovered the 10 Hz message** correctly.
+
+---
+
+## Quick tips (only if you change settings later)
+
+* If you change `T` or `Fs`, convert **Hz → FFT bins** like:
+
+  ```matlab
+  kc = round(cutoff * N / Fs);
+  X = fft(x);
+  X(kc+2:end-kc) = 0;
+  x_lp = real(ifft(X));
+  ```
+* For a centered spectrum (−Fs/2…+Fs/2), use `fftshift`:
+
+  ```matlab
+  f = (-N/2:N/2-1)*(Fs/N);
+  plot(f, abs(fftshift(fft(phi))));
+  ```
+
+---
+
+## Bottom line
+
+* Your code **runs** and cleanly implements **Weaver SSB (USB)** modulation at **10010 Hz** and **correct demodulation** back to **10 Hz**.
+* Every block (mix → LPF → mix → sum) is doing exactly what the theory says, and your plots show the right things.
+
+If you want, I can package this into a **short PDF/PPT** with the plots and 1–2 bullet talking points per figure—ready for your presentation.

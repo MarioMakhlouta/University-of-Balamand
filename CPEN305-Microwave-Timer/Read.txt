@@ -1,0 +1,94 @@
+Here is a **clear, simple explanation** suitable for your report and oral presentation:
+
+---
+
+## **What is PWM (Pulse Width Modulation)?**
+
+PWM stands for **Pulse Width Modulation**.
+It is a technique where the output pin is switched **ON and OFF very quickly**, but we change **how long it stays ON compared to OFF**. Instead of giving the servo a continuous voltage, we send **pulses**. The servo reads the *width* (duration) of each pulse and moves to a specific angle based on that width.
+
+Think of it like blinking a light very fast:
+
+| ON time         | OFF time    | How servo understands it                   |
+| --------------- | ----------- | ------------------------------------------ |
+| Short ON pulse  | Long OFF    | Servo turns one direction or stays neutral |
+| Longer ON pulse | Shorter OFF | Servo rotates faster/other direction       |
+
+The **frequency** of these pulses for standard servo control is usually **50 Hz**, meaning **one pulse every 20 ms**.
+
+---
+
+## **How the servo interprets PWM**
+
+Each pulse has **two components**:
+
+1. **Pulse period (always ~20 ms for servo)**
+2. **Pulse width (1 ms → 2 ms high signal)**
+
+| Pulse Width (High time) | Approx. meaning                          |
+| ----------------------- | ---------------------------------------- |
+| ~1.0 ms                 | Full left/Stop (depending on servo type) |
+| ~1.5 ms                 | Middle/Neutral position                  |
+| ~2.0 ms                 | Full right/Forward                       |
+
+In our project we use **FS5103R Continuous Rotation servo**.
+Unlike positional servos, continuous servos respond like this:
+
+| ~1.5 ms | Stop (no rotation) |
+| ~2.0 ms | Rotate forward |
+| ~1.0 ms | Rotate backward |
+
+---
+
+## **How our code generates PWM**
+
+Inside `ServoTask()` we manually toggle the RA3 pin:
+
+```c
+ServoPWM = 1;  Delay10KTCYx(4);   // ON ~2ms   → run
+ServoPWM = 0;  Delay10KTCYx(36);  // OFF ~18ms → total ~20ms frame
+```
+
+This creates a **repeating 20 ms frame** with the high time set by us.
+
+* While counting → servo receives **~2 ms pulse** → it ROTATES
+* When finished → servo receives **~1.5 ms pulse** → servo STOPS
+
+We aren’t using hardware PWM; instead we do **software PWM using delay cycles**, which is simpler for beginners and fits the project.
+
+---
+
+## **Simple real-life analogy**
+
+Imagine telling a robot to move by tapping its shoulder:
+
+* Short tap → move slowly or stay still
+* Long tap → move more
+* Repeated taps rhythmically → robot moves smoothly
+
+PWM "taps" the servo input the same way.
+
+---
+
+## **Why PWM is useful here**
+
+* Servos require **very little power because signal isn’t always ON**
+* We control motion **digitally** using time, not voltage
+* Easy to generate using timers/delay instructions
+* Only one microcontroller pin is needed
+
+---
+
+### 3-line summary for your report:
+
+> PWM is a method of controlling devices by sending fast ON/OFF pulses instead of a constant voltage. A servo reads the width of each pulse to know how fast and in which direction to rotate. In this project we generate a 50 Hz PWM signal manually in code, using ~2 ms pulses during countdown and ~1.5 ms pulses for stop mode.
+
+---
+
+If you want, I can also prepare:
+
+✔ A diagram explaining PWM visually
+✔ A short explanation formatted for report section
+✔ A figure caption to insert under servo picture
+
+Just tell me **Style A / B / C** and I’ll format it.

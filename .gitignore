@@ -1,0 +1,34 @@
+# FPGA simulation compiled outputs
+simulation/
+*.qpg
+*.svo
+*.sof
+*.rbf
+*.pof
+*.jic
+*.svf
+incremental_db/
+db/
+greybox_tmp/
+
+# Large binary presentations (>50MB)
+# PowerPoint files > 50 MB are warned by GitHub; keep small ones
+# To re-add a small pptx: git add -f yourfile.pptx
+
+# Build artifacts
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+
+# Java
+*.class
+*.jar
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini

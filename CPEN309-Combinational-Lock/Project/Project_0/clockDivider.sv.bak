@@ -1,0 +1,22 @@
+module clockDivider(
+    input logic clk,            // 50 MHz clock
+    input logic rst,            // Reset
+    output logic tick_2ms       // Goes high every 2 ms
+);
+
+    logic [16:0] counter;       // Enough bits to count to 100,000
+
+    always_ff @(posedge clk, negedge rst) begin
+        if (!rst) begin
+            counter <= 0;
+            tick_2ms <= 0;
+        end else if (counter == 17'd99999) begin
+            counter <= 0;
+            tick_2ms <= 1;
+        end else begin
+            counter <= counter + 1;
+            tick_2ms <= 0;
+        end
+    end
+
+endmodule

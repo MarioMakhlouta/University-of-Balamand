@@ -1,0 +1,83 @@
+module keypadSystem (
+    input logic clk,                 // 50 MHz clock
+    input logic rst,                 // Synchronous reset
+    input logic [3:0] col,           // Keypad column input
+    output logic [3:0] row,          // Keypad row output
+    output logic [31:0] buffer_out   // Final buffer output
+);
+
+    // Internal signals
+    logic tick_2ms;
+    logic key_valid, debounced_key;
+    logic [7:0] key_char;
+    logic st_deb, y_deb;
+
+    // For counter-debouncer
+    logic debounced_tick;
+
+    // FSM <-> Buffer connections
+    logic [3:0] data_out;
+    logic [2:0] index, pointer;
+    logic write_en, clear_all, locked;
+
+    // Instantiate clock divider (generates tick every 2ms)
+    clockDivider clk_div (
+        .clk(clk),
+        .rst(rst),
+        .tick_2ms(tick_2ms)
+    );
+
+    // Instantiate keypad scanner
+    keypadScanner scanner (
+        .clk(clk),
+        .rst(rst),
+        .row(row),
+        .col(col),
+        .key_valid(key_valid),
+        .key_char(key_char)
+    );
+
+    // Instantiate counter for debouncer
+    counter c1 (
+        .clk(clk),
+        .rstN(~rst),
+        .st(st_deb),
+        .y(debounced_tick)
+    );
+
+    // Instantiate debouncer
+    debouncer deb (
+        .pressed(key_valid),
+        .ctr(debounced_tick),
+        .clk(clk),
+        .rstN(~rst),
+        .y(y_deb),        // One-cycle pulse when valid key is pressed
+        .st(st_deb)       // Reset signal for counter
+    );
+
+    // Instantiate controller (FSM)
+    keypad_controller controller (
+        .clk(clk),
+        .rst(rst),
+        .y(y_deb),
+        .key_char(key_char),
+        .data_out(data_out),
+        .index(index),
+        .write_en(write_en),
+        .clear_all(clear_all),
+        .locked(locked),
+        .pointer(pointer)
+    );
+
+    // Instantiate buffer
+    passwordBuffer buffer (
+        .clk(clk),
+        .rst(rst),
+        .data_in(data_out),
+        .index(index),
+        .write_en(write_en),
+        .clear_all(clear_all),
+        .buffer_out(buffer_out)
+    );
+
+endmodule
