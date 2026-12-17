@@ -1,0 +1,4 @@
+acq_10Hz: reset-to-first-VALID = 1796205006.427 - 1796205006.193 (first line after reset, ARMED) = 0.234 s  [same method as first_update_100Hz: 0.115 s]
+acq_1Hz: reset-to-first-VALID = 1796205109.200 - 1796205107.600 = 1.600 s (generator changed 10 Hz -> 1 Hz during recording, before RESET; first VALID after reset reads 1.000 Hz)
+acq_0p5Hz: reset-to-first-VALID = 1796205197.327 - 1796205194.063 = 3.264 s (first VALID after reset reads 0.5000 Hz; recording started at 1.000 Hz, changed before RESET)
+acq_0p2Hz: reset-to-first-VALID = 1796205326.377 - 1796205320.006 = 6.371 s (first VALID after reset reads 0.2000 Hz; recording started at 0.5 Hz, so generator was changed during the recording; exact moment of change vs RESET not logged)

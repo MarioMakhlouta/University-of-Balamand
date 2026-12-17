@@ -1,0 +1,306 @@
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=29500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=36000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+
+CPEN452 Wide-Range Frequency Meter - STM32F401RE
+signal on A0, jumper A0-A1.  Commands: t/e = TI1/ETR counter, r = restart,
+k<Hz>+Enter = calibrate on a known reference (e.g. k1000), z = clear calibration
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=1000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=1500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=2000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=2500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=3000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=3500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=4000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=4500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=5000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=5500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=6000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=6500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=7000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=7500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=8000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=8500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=9000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=9500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=10000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=10500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=11000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=11500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=12000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=12500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=13000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=13500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=14000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=14500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=15000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=15500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=16000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=16500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=17000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=17500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=18000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=18500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=19000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=19500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=20000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=20500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=21000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=21500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=22000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=22500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=23000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=23500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=24000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=24500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=25000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=25500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=26000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=26500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=27000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=27500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=28000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=28500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=29000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=29500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=36000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=36500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=37000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=37500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=38000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=38500 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=39000 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+Œ‚â„B´ñ€Œ‚â„B´ñŒ1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=8 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000014027 uHz  N=8483881  cal=off  age=3 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=99 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012612 uHz  N=8483893  cal=off  age=94 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=89 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012494 uHz  N=8483894  cal=off  age=84 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=79 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=74 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013555 uHz  N=8483885  cal=off  age=69 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+
+CPEN452 Wide-Range Frequency Meter - STM32F401RE
+signal on A0, jumper A0-A1.  Commands: t/e = TI1/ETR counter, r = restart,
+k<Hz>+Enter = calibrate on a known reference (e.g. k1000), z = clear calibration
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=18 ms  capIRQ/s=990  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=0 ms  capIRQ/s=1008  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=96 ms  capIRQ/s=1000  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=91 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=86 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=81 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=76 ms  capIRQ/s=1000  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012376 uHz  N=8483895  cal=off  age=71 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=66 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012730 uHz  N=8483892  cal=off  age=61 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=56 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012612 uHz  N=8483893  cal=off  age=41 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013909 uHz  N=8483882  cal=off  age=36 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=31 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012612 uHz  N=8483893  cal=off  age=26 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=21 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=16 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=11 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=78 ms  capIRQ/s=994  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=0 ms  capIRQ/s=1042  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=96 ms  capIRQ/s=1000  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012259 uHz  N=8483896  cal=off  age=91 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013673 uHz  N=8483884  cal=off  age=86 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013319 uHz  N=8483887  cal=off  age=81 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012494 uHz  N=8483894  cal=off  age=76 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=71 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=66 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=61 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=56 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=51 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012259 uHz  N=8483896  cal=off  age=46 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=41 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=36 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013673 uHz  N=8483884  cal=off  age=31 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012730 uHz  N=8483892  cal=off  age=26 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013201 uHz  N=8483888  cal=off  age=21 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013673 uHz  N=8483884  cal=off  age=16 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012848 uHz  N=8483891  cal=off  age=11 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012730 uHz  N=8483892  cal=off  age=6 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013673 uHz  N=8483884  cal=off  age=1 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013084 uHz  N=8483889  cal=off  age=97 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=92 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013555 uHz  N=8483885  cal=off  age=87 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=82 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=77 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000014027 uHz  N=8483881  cal=off  age=72 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013673 uHz  N=8483884  cal=off  age=67 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=62 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013201 uHz  N=8483888  cal=off  age=57 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000013437 uHz  N=8483886  cal=off  age=52 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=47 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/TI1  q=1000012966 uHz  N=8483890  cal=off  age=42 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+NO SIGNAL  | NO SIGNAL CAPTURE/ETR  q=1000012966 uHz  N=8483890  cal=off  age=100 ms  capIRQ/s=995  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012494 uHz  N=8483894  cal=off  age=0 ms  capIRQ/s=998  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013084 uHz  N=8483889  cal=off  age=4 ms  capIRQ/s=1000  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013084 uHz  N=8483889  cal=off  age=100 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012966 uHz  N=8483890  cal=off  age=95 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013084 uHz  N=8483889  cal=off  age=90 ms  capIRQ/s=1001  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012848 uHz  N=8483891  cal=off  age=86 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012848 uHz  N=8483891  cal=off  age=81 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012848 uHz  N=8483891  cal=off  age=76 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013673 uHz  N=8483884  cal=off  age=71 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012259 uHz  N=8483896  cal=off  age=66 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013319 uHz  N=8483887  cal=off  age=61 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013437 uHz  N=8483886  cal=off  age=56 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013201 uHz  N=8483888  cal=off  age=51 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013437 uHz  N=8483886  cal=off  age=46 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013201 uHz  N=8483888  cal=off  age=41 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012848 uHz  N=8483891  cal=off  age=36 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013201 uHz  N=8483888  cal=off  age=31 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000013555 uHz  N=8483885  cal=off  age=26 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+1.000 kHz  | VALID CAPTURE/ETR  q=1000012848 uHz  N=8483891  cal=off  age=21 ms  capIRQ/s=999  ovr=0  CPU=0.1%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=61 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=35 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100 kHz  | VALID COUNT/TI1  q=100000000000 uHz  N=10000  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100000000000 uHz  N=60000  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/TI1  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=2 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100 kHz  | VALID COUNT/ETR  q=100000000000 uHz  N=10000  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001666667 uHz  N=60001  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100002000000 uHz  N=100002  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+100.0 kHz  | VALID COUNT/ETR  q=100001000000 uHz  N=100001  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+000000 uHz  N=25000321  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000318000000 uHz  N=25000318  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000325000000 uHz  N=25000325  win=1000ms  cal=off  age=25.00 MHz  | VALID COUNT/TI1  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000318000000 uHz  N=25000318  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000319000000 uHz  N=25000319  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000319000000 uHz  N=25000319  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000317000000 uHz  N=25000317  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=86 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000400000000 uHz  N=2500040  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000325000000 uHz  N=15000195  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000316000000 uHz  N=25000316  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000313000000 uHz  N=25000313  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000312000000 uHz  N=25000312  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000336000000 uHz  N=25000336  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=21 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000330000000 uHz  N=2500033  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328333333 uHz  N=15000197  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000333000000 uHz  N=25000333  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000325000000 uHz  N=25000325  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000317000000 uHz  N=25000317  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%

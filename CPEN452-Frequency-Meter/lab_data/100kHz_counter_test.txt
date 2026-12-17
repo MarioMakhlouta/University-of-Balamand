@@ -1,0 +1,5 @@
+100 kHz counter test (A0, COUNT mode), 2026-12-01 ~15:41, picocom.
+ETR: q=100001000000..100002000000 uHz, N=100001..100002, win=1000ms, CPU=0.0%, ovr=0
+TI1: q=100001000000..100002000000 uHz, N=100001..100002, win=1000ms, CPU=0.0%, ovr=0
+Switch t/e: first lines win=100ms then 600ms then 1000ms.
+1 kHz CAPTURE (A1): q=1000012259..1000014027 uHz (~+13 ppm), N~8483886, capIRQ/s=999, ovr=0, CPU=0.1%

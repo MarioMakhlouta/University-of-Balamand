@@ -1,0 +1,28 @@
+1796132981.918 100.0 Hz  | VALID CAPTURE/TI1  q=100001310 uHz  N=9239879  cal=off  age=80 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132982.417 100.0 Hz  | VALID CAPTURE/TI1  q=100001288 uHz  N=9239881  cal=off  age=30 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132982.917 100.0 Hz  | VALID CAPTURE/TI1  q=100001364 uHz  N=9239874  cal=off  age=90 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132983.415 100.0 Hz  | VALID CAPTURE/TI1  q=100001061 uHz  N=9239902  cal=off  age=40 ms  capIRQ/s=100  ovr=0  CPU=0.0%
+1796132983.917 100.0 Hz  | VALID CAPTURE/TI1  q=100001028 uHz  N=9239905  cal=off  age=0 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132984.456 
+1796132984.462 CPEN452 Wide-Range Frequency Meter - STM32F401RE
+1796132984.467 signal on A0, jumper A0-A1.  Commands: t/e = TI1/ETR counter, r = restart,
+1796132984.474 k<Hz>+Enter = calibrate on a known reference (e.g. k1000), z = clear calibration
+1796132984.481 ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=18 ms  capIRQ/s=110  ovr=0  CPU=0.0%
+1796132984.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001786 uHz  N=9239835  cal=off  age=0 ms  capIRQ/s=107  ovr=0  CPU=0.0%
+1796132985.074 100.0 Hz  | VALID CAPTURE/TI1  q=100000931 uHz  N=9239914  cal=off  age=60 ms  capIRQ/s=100  ovr=0  CPU=0.0%
+1796132985.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001223 uHz  N=9239887  cal=off  age=10 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132986.077 100.0 Hz  | VALID CAPTURE/TI1  q=100001374 uHz  N=9239873  cal=off  age=70 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132986.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001613 uHz  N=9239851  cal=off  age=20 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132987.078 100.0 Hz  | VALID CAPTURE/TI1  q=100001299 uHz  N=9239880  cal=off  age=80 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132987.578 100.0 Hz  | VALID CAPTURE/TI1  q=100000747 uHz  N=9239931  cal=off  age=30 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132988.076 100.0 Hz  | VALID CAPTURE/TI1  q=100001385 uHz  N=9239872  cal=off  age=90 ms  capIRQ/s=100  ovr=0  CPU=0.0%
+1796132988.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001190 uHz  N=9239890  cal=off  age=40 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132989.076 100.0 Hz  | VALID CAPTURE/TI1  q=100001688 uHz  N=9239844  cal=off  age=100 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132989.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001710 uHz  N=9239842  cal=off  age=50 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132990.078 100.0 Hz  | VALID CAPTURE/TI1  q=100001320 uHz  N=9239878  cal=off  age=0 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132990.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001385 uHz  N=9239872  cal=off  age=60 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132991.076 100.0 Hz  | VALID CAPTURE/TI1  q=100001872 uHz  N=9239827  cal=off  age=10 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132991.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001775 uHz  N=9239836  cal=off  age=70 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132992.073 100.0 Hz  | VALID CAPTURE/TI1  q=100001807 uHz  N=9239833  cal=off  age=20 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132992.577 100.0 Hz  | VALID CAPTURE/TI1  q=100001753 uHz  N=9239838  cal=off  age=80 ms  capIRQ/s=99  ovr=0  CPU=0.0%
+1796132993.077 100.0 Hz  | VALID CAPTURE/TI1  q=100001732 uHz  N=9239840  cal=off  age=30 ms  capIRQ/s=99  ovr=0  CPU=0.0%

@@ -1,0 +1,662 @@
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=26008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=26508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=27008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=27508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=28008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=28508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=29008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=29508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=30508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=31508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=32508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=33508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=34508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=35508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=36008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=36508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=37008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=37508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=38008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=38508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=39008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=39508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=40008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=40508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=41008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=41508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=42008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=42508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=43008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=43508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=44008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=44508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=45008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=45508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=46008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=46508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=47008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=47508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=48008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=48508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=49008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=49508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=50008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=50508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=51008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=51508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=52008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=52508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=53008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=53508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=54008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=54508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=55008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=55508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=56008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=56508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=57008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=57508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=58008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=58508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=59008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=59508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=60008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=60508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=61008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=61508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=62008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=62508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=63008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=63508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=64008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=64508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=65008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=65508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=66008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=66508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=67008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=67508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=68008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=68508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=69008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=69508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=70008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=70508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=71008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=71508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=72008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=72508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=73008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=73508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=74008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=74508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=75008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=75508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=76008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=76508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=77008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=77508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=78008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=78508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=79008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=79508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=80008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=80508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=81008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=81508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=82008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=82508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=83008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=83508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=84008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=84508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=85008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=85508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=86008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=86508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=87008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=87508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=88008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=88508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=89008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=89508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=90008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=90508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=91008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=91508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=92008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=92508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=93008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=93508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=94008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=94508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=95008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=95508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=96008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=96508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=97008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=97508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=98008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=98508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=99008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=99508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=100008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=100508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=101008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=101508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=102008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=102508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=103008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=103508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=104008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=104508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=105008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=105508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=106008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=106508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=107008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=107508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=108008 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=108508 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=109003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=109503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=110003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=110503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=111003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=111503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=112003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=112503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=113003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=113503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=114003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=114503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=115003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=115503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=116003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=116503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=117003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=117503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=118003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=118503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=119003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=119503 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=120003 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=120114 ms  capIRQ/s=9  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=120614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=121114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=121614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=122114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=122614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=123114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=123614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=124114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=124614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=125114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=125614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=126114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=126614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=127114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=127614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=128114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=128614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=129114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=129614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=130114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=130614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=131114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=131614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=132114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=132614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=133114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=133614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=134114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=134614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=135114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=135614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=136114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=136614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=137114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=137614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=138114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=138614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=139114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=139614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=140114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=140614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=141114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=141614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=142114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=142614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=143114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=143614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=144114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=144614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=145114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=145614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=146114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=146614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=147114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=147614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=148114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=148614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=149114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=149614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=150114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=150614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=151114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=151614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=152114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=152614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=153114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=153614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=154114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=154614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=155114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=155614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=156114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=156614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=157114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=157614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=158114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=158614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=159114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=159614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=160114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=160614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=161114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=161614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=162114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=162614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=163114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=163614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=164114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=164614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=165114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=165614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=166114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=166614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=167114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=167614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=168114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=168614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=169114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=169614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=170114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=170614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=171114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=171614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=172114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=172614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=173114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=173614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=174114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=174614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=175114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=175614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=176114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=176614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=177114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=177614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=178114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=178614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=179114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=179614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=180114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=180614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=181114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=181614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=182114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=182614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=183114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=183614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=184114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=184614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=185114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=185614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=186114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=186614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=187114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=187614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=188114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=188614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=189114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=189614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=190114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=190614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=191114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=191615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=192115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=192615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=193115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=193615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=194115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=194615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=195115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=195615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=196115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=196615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=197115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=197615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=198115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=198615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=199115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=199615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=200115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=200615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=201115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=201615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=202115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=202615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=203115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=203615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=204115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=204615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=205115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=205615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=206115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=206615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=207115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=207615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=208115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=208615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=209115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=209615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=210115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=210615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=211115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=211615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=212115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=212615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=213115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=213615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=214115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=214615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=215115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=215615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=216115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=216615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=217115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=217615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=218115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=218615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=219115 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=219615 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=220114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=220614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=221114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=221614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=222114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=222614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=223114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=223614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=224114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=224614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=225114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=225614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=226114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=226614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=227114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=227614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=228114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=228614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=229114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=229614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=230114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=230614 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=231114 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=231225 ms  capIRQ/s=9  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=231725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=232225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=232725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=233225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=233725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=234225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=234725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=235225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=235725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=236225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=236725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=237225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=237725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=238225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=238725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=239225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=239725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=240225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=240725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=241225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=241725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=242225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=242725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=243225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=243725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=244225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=244725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=245225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=245725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=246225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=246725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=247225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=247725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=248225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=248725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=249225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=249725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=250225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=250725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=251225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=251725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=252225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=252725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=253225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=253725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=254225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=254725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=255225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=255725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=256225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=256725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=257225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=257725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=258225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=258725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=259225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=259725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=260225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=260725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=261225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=261725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=262225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=262725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=263225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=263725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=264225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=264725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=265225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=265725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=266225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=266725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=267225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=267725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=268225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=268725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=269225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=269725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=270225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=270725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=271225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=271725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=272225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=272725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=273225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=273725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=274225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=274725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=275225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=275725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=276225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=276725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=277225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=277725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=278225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=278725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=279225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=279725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=280225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=280725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=281225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=281725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=282225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=282725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=283225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=283725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=284225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=284725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=285225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=285725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=286225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=286725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=287225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=287725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=288225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=288725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=289225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=289725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=290225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=290725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=291225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=291725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=292225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=292725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=293225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=293725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=294225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=294725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=295225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=295725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=296225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=296725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=297225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=297725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=298225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=298725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=299225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=299725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=300225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=300725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=301225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=301725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=302225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=302725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=303225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=303725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=304225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=304725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=305225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=305725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=306225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=306725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=307225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=307725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=308225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=308725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=309225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=309725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=310225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=310725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=311225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=311725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=312225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=312725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=313225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=313725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=314225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=314725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=315225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=315725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=316225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=316725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=317225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=317725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=318225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=318725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=319225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=319725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=320225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=320725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=321225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=321725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=322225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=322725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=323225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=323725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=324225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=324725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=325225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=325725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=326225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=326725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=327225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=327725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=328225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=328725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=329225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=329725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=330225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=330725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=331225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=331725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=332225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=332725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=333225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=333725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=334225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=334725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=335225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=335725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=336225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=336725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=337225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=337725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=338225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=338725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=339225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=339725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=340225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=340725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=341225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=341725 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+NO SIGNAL  | NO SIGNAL CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=342225 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=342337 ms  capIRQ/s=8  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=342837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=343337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=343837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=344337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=344837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=345337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=345837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=346337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=346837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=347337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=347837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=348337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=348837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=349337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=349837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=350337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=350837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=351337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=351837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=352337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=352837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=353337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=353837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=354337 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=354837 ms  capIRQ/s=0  ovr=0  CPU=0.0%
+ARMED  | ARMED CAPTURE/TI1  q=0 uHz  N=0  cal=off  age=355337 ms  capIRQ/s=0  ovr=0  CPU=0.0%

@@ -1,0 +1,29 @@
+=== How to use fm_core / fm_hw in a CubeMX / STM32CubeIDE project (NUCLEO-F401RE) ===
+
+1) CubeMX: Board = NUCLEO-F401RE, "Initialize all peripherals with default mode" = YES.
+   Clock tree: HSE bypass (8 MHz from ST-LINK), PLL -> SYSCLK 84 MHz, APB1 /2 (timers get 84 MHz).
+   Do NOT enable TIM2/TIM3/TIM5 in CubeMX - fm_hw.c configures them (registers) itself.
+
+2) Copy fm_core.c, fm_hw.c  ->  Core/Src      fm_core.h, fm_hw.h  ->  Core/Inc
+
+3) Core/Src/main.c  (inside the USER CODE blocks only)
+
+   /* USER CODE BEGIN Includes */
+   #include "fm_hw.h"
+   /* USER CODE END Includes */
+
+   /* USER CODE BEGIN 2 */
+   fm_app_init();
+   /* USER CODE END 2 */
+
+   while (1)
+   {
+     /* USER CODE END WHILE */
+     /* USER CODE BEGIN 3 */
+     fm_app_loop();
+   }
+   /* USER CODE END 3 */
+
+4) If CubeMX generated its own TIM3_IRQHandler / TIM5_IRQHandler (only when you enabled
+   those timers), delete the generated ones - fm_hw.c provides them.
+5) Build, flash, open a terminal on the ST-LINK COM port: 115200 8N1.

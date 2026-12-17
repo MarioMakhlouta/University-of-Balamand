@@ -1,0 +1,148 @@
+%% Aircraft landing control using Mamdani fuzzy logic
+% Rabih HusseinKiwan | A2120151 | ELEN27:Fuzzy Logic
+% Educational adaptation of the linked aircraft landing presentation.
+% Requires MATLAB with Fuzzy Logic Toolbox (object-based FIS API).
+% This simplified model is not a validated aircraft autopilot.
+clear; clc; close all;
+
+%% 1 Create the fuzzy inference system
+fis = mamfis('Name','AircraftLanding');
+fis.AndMethod = 'min';
+fis.OrMethod = 'max';
+fis.ImplicationMethod = 'min';
+fis.AggregationMethod = 'max';
+fis.DefuzzificationMethod = 'centroid';
+opt = evalfisOptions('NumSamplePoints',601);
+
+%% 2 Height input in feet
+% Index order: 1=NZ, 2=S, 3=M, 4=L.
+fis = addInput(fis,[0 1000],'Name','Height');
+fis = addMF(fis,'Height','trimf',[0 0 500],'Name','NZ');
+fis = addMF(fis,'Height','trimf',[-200 300 800],'Name','S');
+fis = addMF(fis,'Height','trimf',[300 800 1300],'Name','M');
+fis = addMF(fis,'Height','trimf',[500 1000 1000],'Name','L');
+
+%% 3 Vertical velocity input in feet per second
+% Negative means descending; positive means climbing.
+% Index order: 1=DL, 2=DS, 3=Z, 4=US, 5=UL.
+fis = addInput(fis,[-30 30],'Name','Velocity');
+fis = addMF(fis,'Velocity','trapmf',[-30 -30 -20 -10],...
+    'Name','DL');
+fis = addMF(fis,'Velocity','trimf',[-20 -10 0],'Name','DS');
+fis = addMF(fis,'Velocity','trimf',[-10 0 10],'Name','Z');
+fis = addMF(fis,'Velocity','trimf',[0 10 20],'Name','US');
+fis = addMF(fis,'Velocity','trapmf',[10 20 30 30],...
+    'Name','UL');
+
+%% 4 Net control force output in lbf
+% Unit mass is 1 slug; gravity is absorbed into this net-force model.
+fis = addOutput(fis,[-30 30],'Name','Force');
+fis = addMF(fis,'Force','trapmf',[-30 -30 -20 -10],...
+    'Name','DL');
+fis = addMF(fis,'Force','trimf',[-20 -10 0],'Name','DS');
+fis = addMF(fis,'Force','trimf',[-10 0 10],'Name','Z');
+fis = addMF(fis,'Force','trimf',[0 10 20],'Name','US');
+fis = addMF(fis,'Force','trapmf',[10 20 30 30],...
+    'Name','UL');
+
+%% 5 Add all 20 rules
+% Columns: height MF, velocity MF, force MF, weight, connection.
+% Weight=1; connection=1 means AND.
+rulelist = [
+    1 1 5 1 1; 1 2 5 1 1; 1 3 3 1 1;
+    1 4 2 1 1; 1 5 2 1 1;
+    2 1 5 1 1; 2 2 4 1 1; 2 3 3 1 1;
+    2 4 2 1 1; 2 5 1 1 1;
+    3 1 4 1 1; 3 2 3 1 1; 3 3 2 1 1;
+    3 4 1 1 1; 3 5 1 1 1;
+    4 1 3 1 1; 4 2 2 1 1; 4 3 1 1 1;
+    4 4 1 1 1; 4 5 1 1 1];
+fis = addRule(fis,rulelist);
+disp('Fuzzy rules:');
+disp(showrule(fis));
+
+%% 6 Evaluate examples and compare defuzzification
+cases = [1000 -20; 800 -10; 300 -10; 0 -20; 0 0; 1000 20];
+forces = evalfis(fis,cases,opt);
+caseTable = array2table([cases forces],...
+    'VariableNames',{'Height_ft','Velocity_ft_s','Force_lbf'});
+disp(caseTable);
+fisMOM = fis;
+fisMOM.DefuzzificationMethod = 'mom';
+fprintf('Initial centroid force: %.4f lbf\n',forces(1));
+fprintf('Initial MOM force: %.4f lbf\n',...
+    evalfis(fisMOM,[1000 -20],opt));
+assert(abs(forces(1)-4.49685535)<0.01,...
+    'Initial force differs from the independent reference.');
+assert(abs(evalfis(fis,[0 0],opt))<1e-8,...
+    'Expected zero force at ground level and zero velocity.');
+
+%% 7 Plot membership functions and the control surface
+figure('Name','Membership functions');
+subplot(3,1,1); plotmf(fis,'input',1); grid on;
+title('Height membership functions'); xlabel('Height (ft)');
+subplot(3,1,2); plotmf(fis,'input',2); grid on;
+title('Velocity membership functions'); xlabel('Velocity (ft/s)');
+subplot(3,1,3); plotmf(fis,'output',1); grid on;
+title('Force membership functions'); xlabel('Force (lbf)');
+figure('Name','Control surface');
+gensurf(fis); xlabel('Height (ft)'); ylabel('Velocity (ft/s)');
+zlabel('Force (lbf)'); title('Mamdani control surface');
+% Optional interactive inspection (availability depends on release):
+% fuzzyLogicDesigner(fis)
+% ruleview(fis)  % Legacy viewer used in the supplied washer example.
+
+%% 8 Simulate the feedback loop
+% Forward Euler: use OLD velocity for the next height.
+dt = 1; mass = 1; maxSteps = 600;
+h = 1000; v = -20;
+logData = zeros(maxSteps+1,4);
+status = 'Maximum simulation time reached';
+for k = 0:maxSteps
+    assert(h>=0 && h<=1000 && v>=-30 && v<=30,...
+        'State outside the defined fuzzy input domain.');
+    f = evalfis(fis,[h v],opt);
+    assert(isfinite(f),'Nonfinite controller output.');
+    logData(k+1,:) = [k*dt h v f];
+    if h<=1 && abs(v)<=1
+        status = 'Near-ground criterion met; not exact touchdown';
+        break;
+    end
+    if k==maxSteps
+        break;
+    end
+    hNext = h + v*dt;
+    vNext = v + (f/mass)*dt;
+    if hNext<0
+        status = 'Ground crossing predicted; stopped before crossing';
+        break;
+    end
+    if hNext>1000 || abs(vNext)>30
+        status = 'Next state outside fuzzy domain; simulation stopped';
+        break;
+    end
+    h = hNext;
+    v = vNext;
+end
+logData = logData(1:k+1,:);
+trajectory = array2table(logData,'VariableNames',...
+    {'Time_s','Height_ft','Velocity_ft_s','Force_lbf'});
+disp('First four states:'); disp(trajectory(1:4,:));
+fprintf('%s\n',status);
+fprintf('Final t=%.0f s, h=%.4f ft, v=%.4f ft/s\n',...
+    logData(end,1),logData(end,2),logData(end,3));
+
+%% 9 Plot and save the results
+figure('Name','Closed-loop response');
+subplot(3,1,1); plot(logData(:,1),logData(:,2),'LineWidth',1.5);
+ylabel('Height (ft)'); grid on; title(status);
+subplot(3,1,2); plot(logData(:,1),logData(:,3),'LineWidth',1.5);
+ylabel('Velocity (ft/s)'); grid on;
+subplot(3,1,3); plot(logData(:,1),logData(:,4),'LineWidth',1.5);
+ylabel('Force (lbf)'); xlabel('Time (s)'); grid on;
+% Save beside this script, regardless of MATLAB's current folder.
+outputDir = fileparts(mfilename('fullpath'));
+if isempty(outputDir), outputDir = pwd; end
+writetable(trajectory,fullfile(outputDir,'landing_trajectory.csv'));
+writetable(caseTable,fullfile(outputDir,'landing_test_cases.csv'));
+writeFIS(fis,fullfile(outputDir,'aircraft_landing.fis'));

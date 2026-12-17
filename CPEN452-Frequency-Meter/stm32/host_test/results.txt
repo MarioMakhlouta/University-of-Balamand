@@ -1,0 +1,124 @@
+gcc -O2 -Wall -Wextra -std=c11 -o test_core test_core.c ../fm_core.c -lm
+./test_core vec_text.txt
+[1] formatter: 14466 vectors, 0 mismatches
+[2] 64-bit time-stamp extension: 400000 cases, 0 errors
+[3] simulation, clock error +0 ppm
+    f_true     path   display      err[%]     first valid[s] digits  N     
+    0.05       CAP    0.05000 Hz   0.000000   27.40          4       1680000000
+    0.1        CAP    0.1000 Hz    0.000000   13.70          4       840000000
+    0.2        CAP    0.2000 Hz    0.000000   6.85           4       420000000
+    0.5        CAP    0.5000 Hz    0.000000   2.74           4       168000000
+    1          CAP    1.000 Hz     0.000000   1.37           4       84000000
+    10         CAP    10.00 Hz     0.000000   0.14           4       8400000
+    100        CAP    100.0 Hz     0.000000   0.11           4       8400000
+    1000       CAP    1.000 kHz    0.000000   0.11           4       8484000
+    10000      CAP    10.00 kHz    0.000000   0.11           4       8400000
+    20000      CAP    20.00 kHz    0.000012   0.11           4       8400001
+    30000      CAP    30.00 kHz    0.000000   0.11           4       8400000
+    49000      CAP    49.00 kHz    0.000000   0.11           4       8400000
+    50000      COUNT  50.00 kHz    0.000000   0.10           4       50000 
+    60000      COUNT  60.00 kHz    0.000000   0.10           4       60000 
+    100000     COUNT  100.0 kHz    0.000000   0.10           4       100000
+    150000     COUNT  150.0 kHz    0.000000   0.10           4       150000
+    1e+06      COUNT  1.000 MHz    0.000000   0.10           4       1000000
+    1e+07      COUNT  10.00 MHz    0.000000   0.03           4       10000000
+    2e+07      COUNT  20.00 MHz    0.000000   0.02           4       20000000
+    4e+07      COUNT  40.00 MHz    0.000000   0.01           4       40000000
+[3] simulation, clock error +50 ppm
+    f_true     path   display      err[%]     first valid[s] digits  N     
+    0.05       CAP    0.05000 Hz   0.004000   27.41          4       1680084000
+    0.1        CAP    0.1000 Hz    0.005000   13.71          4       840042000
+    0.2        CAP    0.2000 Hz    0.005000   6.86           4       420021000
+    0.5        CAP    0.5000 Hz    0.005000   2.75           4       168008400
+    1          CAP    1.000 Hz     0.005000   1.38           4       84004200
+    10         CAP    10.00 Hz     0.005000   0.14           4       8400420
+    100        CAP    100.0 Hz     0.005000   0.11           4       8400420
+    1000       CAP    1.000 kHz    0.005000   0.11           4       8400420
+    10000      CAP    10.00 kHz    0.005000   0.11           4       8400420
+    20000      CAP    20.00 kHz    0.005000   0.11           4       8400420
+    30000      CAP    30.00 kHz    0.005000   0.11           4       8400420
+    49000      CAP    49.00 kHz    0.005000   0.11           4       8400420
+    50000      COUNT  50.00 kHz    0.004000   0.11           4       49998 
+    60000      COUNT  60.00 kHz    0.005000   0.19           4       59997 
+    100000     COUNT  100.0 kHz    0.005000   0.19           4       99995 
+    150000     COUNT  150.0 kHz    0.004667   0.19           4       149993
+    1e+06      COUNT  1.000 MHz    0.005000   0.19           4       999950
+    1e+07      COUNT  10.00 MHz    0.005000   0.03           4       9999500
+    2e+07      COUNT  20.00 MHz    0.005000   0.02           4       19999000
+    4e+07      COUNT  40.00 MHz    0.005000   0.01           4       39998000
+[3] simulation, clock error -50 ppm
+    f_true     path   display      err[%]     first valid[s] digits  N     
+    0.05       CAP    0.05000 Hz   0.006000   27.40          4       1679916000
+    0.1        CAP    0.1000 Hz    0.005000   13.70          4       839958000
+    0.2        CAP    0.2000 Hz    0.005000   6.85           4       419979000
+    0.5        CAP    0.5000 Hz    0.005000   2.74           4       167991600
+    1          CAP    1.000 Hz     0.005000   1.37           4       83995800
+    10         CAP    10.00 Hz     0.005000   0.24           4       16799160
+    100        CAP    100.0 Hz     0.005000   0.12           4       9239538
+    1000       CAP    1.000 kHz    0.004998   0.11           4       8483576
+    10000      CAP    10.00 kHz    0.005007   0.11           4       8407979
+    20000      CAP    20.00 kHz    0.005010   0.11           4       8403779
+    30000      CAP    30.00 kHz    0.005010   0.11           4       8402379
+    49000      CAP    49.00 kHz    0.004991   0.11           4       8401295
+    50000      COUNT  50.00 kHz    0.006000   0.10           4       50003 
+    60000      COUNT  60.00 kHz    0.005000   0.10           4       60003 
+    100000     COUNT  100.0 kHz    0.005000   0.10           4       100005
+    150000     COUNT  150.0 kHz    0.005333   0.10           4       150008
+    1e+06      COUNT  1.000 MHz    0.005000   0.10           4       1000050
+    1e+07      COUNT  10.00 MHz    0.005000   0.02           4       10000500
+    2e+07      COUNT  20.00 MHz    0.005000   0.01           4       20001000
+    4e+07      COUNT  40.00 MHz    0.005000   0.01           4       40002000
+[4] frequency jumps (+0 ppm)
+    -> 1000        reads 1.000 kHz    err 0.00000 %  first valid 0.11 s (CAP)
+    -> 1e+07       reads 10.00 MHz    err 0.00000 %  first valid 0.03 s (COUNT)
+    -> 0.5         reads 0.5000 Hz    err 0.00000 %  first valid 2.74 s (CAP)
+    -> 100000      reads 100.0 kHz    err 0.00000 %  first valid 0.10 s (COUNT)
+    -> 20          reads 20.00 Hz     err 0.00000 %  first valid 0.22 s (CAP)
+    -> 4e+07       reads 40.00 MHz    err 0.00000 %  first valid 0.01 s (COUNT)
+    -> 50000       reads 50.00 kHz    err 0.00000 %  first valid 0.10 s (COUNT)
+    -> 1000        reads 1.000 kHz    err 0.00000 %  first valid 0.21 s (CAP)
+[5] sliding window ring (30 gates, 32-bit wrap): 0 errors
+[6] COUNT window growth and restart
+    1.000123 MHz after 0.35 s: win=3 gates N=300037 err=0.000033 % digits=4  1.000 MHz
+    after 1.35 s            : win=10 gates N=1000123 err=0.000000 % digits=4  1.000 MHz
+    jump to 1.1 MHz, 0.45 s : win=4 gates N=440000 err=0.000000 %  1.100 MHz
+    hysteresis 25/50 kHz: OK
+[7a] calibration arithmetic: 100000 round trips (+-1000 ppm, q up to 9e15 uHz), 0 errors
+[7b] calibration in the simulator, crystal error +50.0 ppm
+    before: 0.00500 % error, cal = +50 ppm
+    0.5        CAP    0.5000 Hz      err =    0.000 ppm (bound 2.52)  digits=4
+    1          CAP    1.000 Hz       err =    0.000 ppm (bound 1.54)  digits=4
+    100        CAP    100.0 Hz       err =    0.000 ppm (bound 0.87)  digits=4
+    12345.7    CAP    12.35 kHz      err =    0.020 ppm (bound 0.86)  digits=4
+    10000      CAP    10.00 kHz      err =    0.000 ppm (bound 0.86)  digits=4
+    49000      CAP    49.00 kHz      err =    0.000 ppm (bound 0.86)  digits=4
+    100000     COUNT  100.0 kHz      err =    0.002 ppm (bound 30.50)  digits=4
+    1e+06      COUNT  1.000 MHz      err =    0.002 ppm (bound 3.50)  digits=4
+    1e+07      COUNT  10.00 MHz      err =    0.003 ppm (bound 0.80)  digits=4
+    3e+07      COUNT  30.00 MHz      err =    0.002 ppm (bound 0.60)  digits=4
+[7b] calibration in the simulator, crystal error -37.5 ppm
+    before: 0.00375 % error, cal = -37 ppm
+    0.5        CAP    0.5000 Hz      err =    0.000 ppm (bound 2.52)  digits=4
+    1          CAP    1.000 Hz       err =    1.000 ppm (bound 1.54)  digits=4
+    100        CAP    100.0 Hz       err =    0.560 ppm (bound 0.83)  digits=4
+    12345.7    CAP    12.35 kHz      err =    0.569 ppm (bound 0.86)  digits=4
+    10000      CAP    10.00 kHz      err =    0.582 ppm (bound 0.86)  digits=4
+    49000      CAP    49.00 kHz      err =    0.526 ppm (bound 0.86)  digits=4
+    100000     COUNT  100.0 kHz      err =    2.999 ppm (bound 30.50)  digits=4
+    1e+06      COUNT  1.000 MHz      err =    0.999 ppm (bound 3.50)  digits=4
+    1e+07      COUNT  10.00 MHz      err =    0.499 ppm (bound 0.80)  digits=4
+    3e+07      COUNT  30.00 MHz      err =    0.499 ppm (bound 0.60)  digits=4
+[7b] calibration in the simulator, crystal error +12.4 ppm
+    before: 0.00124 % error, cal = +12 ppm
+    0.5        CAP    0.5000 Hz      err =    0.000 ppm (bound 2.52)  digits=4
+    1          CAP    1.000 Hz       err =    0.000 ppm (bound 1.54)  digits=4
+    100        CAP    100.0 Hz       err =    0.380 ppm (bound 0.87)  digits=4
+    12345.7    CAP    12.35 kHz      err =    0.414 ppm (bound 0.86)  digits=4
+    10000      CAP    10.00 kHz      err =    0.500 ppm (bound 0.86)  digits=4
+    49000      CAP    49.00 kHz      err =    0.381 ppm (bound 0.86)  digits=4
+    100000     COUNT  100.0 kHz      err =    8.000 ppm (bound 30.50)  digits=4
+    1e+06      COUNT  1.000 MHz      err =    0.000 ppm (bound 3.50)  digits=4
+    1e+07      COUNT  10.00 MHz      err =    0.400 ppm (bound 0.80)  digits=4
+    3e+07      COUNT  30.00 MHz      err =    0.400 ppm (bound 0.60)  digits=4
+
+481 checks, 0 failures

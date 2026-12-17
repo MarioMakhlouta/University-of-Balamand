@@ -1,0 +1,95 @@
+mmakhlou@mmakhlou:~$ picocom -b 115200 --logfile ~/freq/freq_log.txt /dev/ttyACM0
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : /home/mmakhlou/freq/freq_log.txt
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+000000 uHz  N=25000321  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000318000000 uHz  N=25000318  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000325000000 uHz  N=25000325  win=1000ms  cal=off  age=25.00 MHz  | VALID COUNT/TI1  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000318000000 uHz  N=25000318  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000319000000 uHz  N=25000319  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000319000000 uHz  N=25000319  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000317000000 uHz  N=25000317  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=94 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=86 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000400000000 uHz  N=2500040  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000325000000 uHz  N=15000195  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000316000000 uHz  N=25000316  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000323000000 uHz  N=25000323  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000322000000 uHz  N=25000322  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000313000000 uHz  N=25000313  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000320000000 uHz  N=25000320  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000312000000 uHz  N=25000312  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000336000000 uHz  N=25000336  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/ETR  q=25000329000000 uHz  N=25000329  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+NO SIGNAL  | NO SIGNAL COUNT/TI1  q=25000331000000 uHz  N=25000331  win=1000ms  cal=off  age=21 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000330000000 uHz  N=2500033  win=100ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328333333 uHz  N=15000197  win=600ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000328000000 uHz  N=25000328  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000327000000 uHz  N=25000327  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000333000000 uHz  N=25000333  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000325000000 uHz  N=25000325  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000317000000 uHz  N=25000317  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000326000000 uHz  N=25000326  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+25.00 MHz  | VALID COUNT/TI1  q=25000324000000 uHz  N=25000324  win=1000ms  cal=off  age=0 ms  capIRQ/s=0  ovr=39855  CPU=0.0%
+
+Terminating...
+Thanks for using picocom
+mmakhlou@mmakhlou:~$ 
